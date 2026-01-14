@@ -1,0 +1,1 @@
+Feature: Login\n  Scenario: Successful login\n    Given the user is on the login page\n    When the user enters valid credentials and clicks login\n    Then the user should be redirected to the dashboard

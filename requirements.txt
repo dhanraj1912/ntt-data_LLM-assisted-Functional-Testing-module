@@ -1,0 +1,5 @@
+openai
+behave
+playwright
+python-dotenv
+pyyaml
